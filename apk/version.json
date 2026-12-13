@@ -1,8 +1,8 @@
 {
-  "app_version_name": "2.0.0.9",
-  "app_version_code": 9,
+  "app_version_name": "2.0.0.10",
+  "app_version_code": 10,
   "apk_file": "palate.apk",
-  "sha256": "60a158377b23b2b1de91159ab5eabc7fc3c60aa3ed5e3205cd488f9c0750bfda",
-  "size": 3443519,
-  "built_at": "2026-12-13T19:02:58+09:00"
+  "sha256": "cdd6a83e494b7ac3f56f2397fc743377e1a092916bd7cff928f491e1d95a7ed2",
+  "size": 22025411,
+  "built_at": "2026-12-13T23:06:44+09:00"
 }

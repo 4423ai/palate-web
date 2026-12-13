@@ -1,9 +1,9 @@
 {
-  "bundle_version": 17,
-  "bundle_file": "palate-bundle-17.zip",
-  "sha256": "463806eae307de6ee2318769304891fc853d0fe838ba2f67e65872ba232dd5d9",
-  "size": 411140,
+  "bundle_version": 18,
+  "bundle_file": "palate-bundle-18.zip",
+  "sha256": "2d566aaf946cacb0201b27aaea94101f020d05c4f5bb77c93da6d40a4ba24a8f",
+  "size": 411139,
   "compat_min": 1,
   "compat_max": null,
-  "built_at": "2026-12-13T18:59:59.493Z"
+  "built_at": "2026-12-13T19:01:57.638Z"
 }
